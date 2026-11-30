@@ -1,47 +1,41 @@
 # Giuseppe Delli Paoli
 
-**AI Developer & Consultant** — I build AI products that ship, and help Italian companies adopt AI without the hype.
+**Technical founder of RefertAI and developer of complete software products.** I design and build business applications, SaaS and AI workflows, from requirements and architecture to interfaces, backend, integrations, testing and release.
 
-🔗 [refertai.app](https://refertai.app) · [LinkedIn](https://www.linkedin.com/in/giuseppe-delli-paoli) · 📧 giuseppedellipaoli111@gmail.com
+Based in Italy, I work remotely in Italian and English. My overall experience spans five years across digital projects, e-commerce and product development.
 
----
+[Portfolio and services](https://giuseppedellipaoli.it/en/) · [LinkedIn](https://www.linkedin.com/in/giuseppedellipaoli/) · [Contenuti in italiano](https://giuseppedellipaoli.it/)
 
-## What I've built
+## Products and project evidence
 
-> Core code is **private** (commercial products). Demos available on request — or just try the live apps.
+### RefertAI — veterinary radiology software
 
-### 🩻 RefertAI — [refertai.app](https://refertai.app)
-AI-assisted veterinary radiology reporting. DICOM upload → draft report in seconds (vs ~15 minutes manual). 60+ radiography machines supported.
-`Computer Vision` `LLM` `DICOM` `Python` `Cloud deployment`
+A web and Windows product connecting DICOM import, image viewing, measurements, Python/PyTorch services and reviewed PDF/Word reports. RefertAI was selected among the 100 finalists of DigithON 2026.
 
-### 📱 Social Media Automation Platform
-White-label pipeline used by marketing agencies: raw client notes → brand-consistent posts, scheduled multi-platform, multi-location.
-`LLM` `Workflow automation` `API integrations`
+[Product case and original screenshots](https://giuseppedellipaoli.it/en/refertai.html) · [RefertAI](https://refertai.app/)
 
-### 🏢 Business Automation for SMEs
-Lead handling, document processing, internal workflows — including franchise multi-location publishing.
-`Process automation` `AI integration`
+### Puntualia — financial SaaS
 
-### 🧪 Vertical AI SaaS Lab *(in development)*
-Five vertical AI products built on one engine: fintech (invoice analysis), legal (contract risk), real estate (valuation), HR (CV matching), logistics (anomaly tracking).
-`Next.js` `Claude API` `TypeScript`
+A multi-tenant application connecting invoice intake, reconciliation, reminders, replies, case history, subscriptions and payments. The work includes data isolation and persistent processes across the complete product.
 
-### ⚖️ EU AI Act Advisory
-Practical compliance for Italian SMEs: AI usage policies, Art. 4 staff literacy training, risk mapping of AI tools already in use.
+[Project case and demonstration](https://giuseppedellipaoli.it/puntualia.html)
 
----
+### QuotAI — document and quotation workflows
 
-## Certifications
+An application prototype for document intake and classification, PDF/Excel request extraction, catalogue matching, deterministic pricing, source traceability and review before export.
 
-![AWS](https://img.shields.io/badge/AWS-Generative_AI-232F3E?logo=amazonwebservices&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-Cloud_Essentials-232F3E?logo=amazonwebservices&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-Generative_AI-4285F4?logo=googlecloud&logoColor=white)
-![Google](https://img.shields.io/badge/Google-AI_Essentials-4285F4?logo=google&logoColor=white)
+The public demonstration runs selected original parsing and compatibility functions with synthetic data. Its guide explains precisely what is tested.
 
----
+[Try the documented demonstration in English](https://giuseppedellipaoli.it/demo/quotai/#english)
 
-## Working principle
+### Alpasso — training platform
 
-> If a consultant can't show you something running in production, they're selling slides.
+Development and adaptation of a platform with author/reviewer/user roles, versioned materials, document intake and persistent AI workflows, preserving the attribution of its MIT-licensed foundation.
 
-First call is free — including "you don't need AI" as a possible answer.
+[Project case](https://giuseppedellipaoli.it/alpasso.html)
+
+## Working with a company
+
+I build custom business software and integrations around the team's actual workflow. Scope, delivery, source code, rights and verification are defined in the agreement. On-premises AI is an option when the requirements call for it.
+
+[Business software and SaaS](https://giuseppedellipaoli.it/en/custom-software-saas.html) · [AI workflow automation](https://giuseppedellipaoli.it/en/ai-workflow-automation.html) · [Start with an example of your work](https://giuseppedellipaoli.it/en/contact.html)
